@@ -1,5 +1,27 @@
 [
   {
+    "id": 33,
+    "season": 3,
+    "title": "Weird and Scary",
+    "date": "November 12, 2026",
+    "description": "At least some of these will get you banned from aux",
+    "tracklist": [
+      { "artist": "Mr. Bungle", "track": "Golem II: The Bionic Vapour Boy" },
+      { "artist": "Angine de Poitrine", "track": "Sarniezz" },
+      { "artist": "Primus", "track": "John the Fisherman" },
+      { "artist": "Daft Punk", "track": "Technologic" },
+      { "artist": "Viagra Boys", "track": "Sports" },
+      { "artist": "Aphex Twin", "track": "Bucephalus Bouncing Ball" },
+      { "artist": "matt proxy", "track": "NEW SOLUTION" },
+      { "artist": "Death Grips", "track": "Thru the Walls" },
+      { "artist": "Ween", "track": "Push Th' Little Daisies" },
+      { "artist": "Dylan Brady", "track": "Needle Guy" },
+      { "artist": "CONNIE & Zelooperz", "track": "GS1" },
+      { "artist": "Danny Brown", "track": "Dance in the Water" }
+    ]
+  },
+
+  {
     "id": 31,
     "season": 3,
     "title": "Fall (again)",
@@ -321,7 +343,7 @@
       { "artist": "Smash Mouth", "track": "Then the Morning Comes" },
       { "artist": "Michael Jackson", "track": "Sunset Driver (Demo)" },
       { "artist": "Spacehog", "track": "Starside" },
-      { "artist": "Angine de poitrine", "track": "Fabienk" },
+      { "artist": "Angine de Poitrine", "track": "Fabienk" },
       { "artist": "John Legend", "track": "Green Light (feat. André 3000)" },
       { "artist": "Electric Light Orchestra", "track": "Starlight" },
       { "artist": "Jamiroquai", "track": "Starchild" },
