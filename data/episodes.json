@@ -1,5 +1,26 @@
 [
   {
+    "id": 34,
+    "season": 3,
+    "title": "CHASE",
+    "date": "November 19, 2026",
+    "description": "Musical virtuoso Chase shares some party bangers",
+    "tracklist": [
+      { "artist": "Modjo", "track": "Lady (Hear Me Tonight)" },
+      { "artist": "Stardust", "track": "Music Sounds Better With You" },
+      { "artist": "Michael Gray", "track": "The Weekend" },
+      { "artist": "Junior Senior", "track": "Move Your Feet" },
+      { "artist": "Capital Cities", "track": "Safe and Sound" },
+      { "artist": "Coldplay", "track": "Adventure of a Lifetime" },
+      { "artist": "Empire Of The Sun", "track": "Walking On A Dream" },
+      { "artist": "Justin Timberlake", "track": "Rock Your Body" },
+      { "artist": "Pharrell Williams", "track": "Frontin'" },
+      { "artist": "Daft Punk", "track": "Get Lucky (feat. Pharrell Williams)" },
+      { "artist": "Daft Punk", "track": "One More Time" }
+    ]
+  },
+
+  {
     "id": 33,
     "season": 3,
     "title": "Weird and Scary",
