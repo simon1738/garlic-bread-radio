@@ -1,5 +1,27 @@
 [
   {
+    "id": 36,
+    "season": 3,
+    "title": "Yearly Wrap",
+    "date": "December 10, 2026",
+    "description": null,
+    "tracklist": [
+      { "artist": "Lucy Bedroque", "track": "Ignorant" },
+      { "artist": "The Dandy Warhols", "track": "Boys Better" },
+      { "artist": "slayr", "track": "Hard Knock" },
+      { "artist": "Hum", "track": "Dreamboat" },
+      { "artist": "Magdalena Bay", "track": "The Beginning" },
+      { "artist": "Silverchair", "track": "Tomorrow" },
+      { "artist": "underscores", "track": "Unlimited Love" },
+      { "artist": "Failure", "track": "Sergeant Politeness" },
+      { "artist": "Angel Du$t", "track": "Set Me Up" },
+      { "artist": "Primus", "track": "Tragedy's a-Comin'" },
+      { "artist": "MIKE", "track": "Watered down" },
+      { "artist": "prettifun", "track": "Bbyangl" },
+      { "artist": "Nirvana", "track": "Drain You" }
+    ]
+  },
+  {
     "id": 35,
     "season": 3,
     "title": "(probably) breaking the WIUX record for most songs played in one hour",
