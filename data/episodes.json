@@ -1,5 +1,27 @@
 [
   {
+    "id": 37,
+    "season": 3,
+    "title": "MY BROTHER!!!!! (kinda)",
+    "date": "December 17, 2026",
+    "description": "Curated by my brother Finn. He unfortunately could not join the show in person but still gave us some great stuff to listen to",
+    "tracklist": [
+      { "artist": "Alex G", "track": "Runner" },
+      { "artist": "The Bonny Men", "track": "Cashmere" },
+      { "artist": "Pearl Jam", "track": "Hail, Hail" },
+      { "artist": "Alice In Chains", "track": "Nutshell" },
+      { "artist": "Seals & Crofts", "track": "Summer Breeze" },
+      { "artist": "Grupo Sonador", "track": "El Gigante de Hierro" },
+      { "artist": "Alex G", "track": "June Guitar" },
+      { "artist": "Daft Punk", "track": "Voyager" },
+      { "artist": "Lúnasa", "track": "The Shore House" },
+      { "artist": "C418", "track": "Living Mice" },
+      { "artist": "R.E.M.", "track": "The One I Love" },
+      { "artist": "Pinback", "track": "Tripoli" }
+    ]
+  },
+
+  {
     "id": 36,
     "season": 3,
     "title": "Yearly Wrap",
@@ -21,6 +43,7 @@
       { "artist": "Nirvana", "track": "Drain You" }
     ]
   },
+
   {
     "id": 35,
     "season": 3,
